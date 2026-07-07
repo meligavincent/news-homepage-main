@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A responsive, accessible news homepage challenge solution."
+    />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+
+    <title>Frontend Mentor | News homepage</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="#" aria-label="News homepage">
+          <img src="./assets/images/logo.svg" alt="W." width="65" height="40" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <ul class="nav-list" role="list">
+            <li><a href="#" aria-current="page">Home</a></li>
+            <li><a href="#new-stories">New</a></li>
+            <li><a href="#popular-stories">Popular</a></li>
+            <li><a href="#">Trending</a></li>
+            <li><a href="#">Categories</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          data-menu-open
+        >
+          <img
+            class="menu-toggle__icon"
+            src="./assets/images/icon-menu.svg"
+            alt=""
+            width="40"
+            height="17"
+            aria-hidden="true"
+          />
+          <span class="sr-only">Open main menu</span>
+        </button>
+      </div>
+    </header>
+
+    <dialog class="mobile-menu" id="mobile-menu" aria-labelledby="mobile-menu-title">
+      <div class="mobile-menu__panel">
+        <h2 class="sr-only" id="mobile-menu-title">Main menu</h2>
+
+        <button class="mobile-menu__close" type="button" data-menu-close>
+          <img
+            class="mobile-menu__close-icon"
+            src="./assets/images/icon-menu-close.svg"
+            alt=""
+            width="32"
+            height="31"
+            aria-hidden="true"
+          />
+          <span class="sr-only">Close main menu</span>
+        </button>
+
+        <nav class="mobile-menu__nav" aria-label="Mobile primary navigation">
+          <ul class="mobile-menu__list" role="list">
+            <li><a href="#" aria-current="page">Home</a></li>
+            <li><a href="#new-stories">New</a></li>
+            <li><a href="#popular-stories">Popular</a></li>
+            <li><a href="#">Trending</a></li>
+            <li><a href="#">Categories</a></li>
+          </ul>
+        </nav>
+      </div>
+    </dialog>
+
+    <main class="container page-layout" id="main-content" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <picture>
+          <source
+            srcset="./assets/images/image-web-3-desktop.jpg"
+            media="(min-width: 48rem)"
+          />
+          <img
+            class="hero__image"
+            src="./assets/images/image-web-3-mobile.jpg"
+            alt="Colorful abstract 3D blocks and geometric shapes."
+            width="686"
+            height="600"
+            fetchpriority="high"
+          />
+        </picture>
+
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">The Bright Future of Web 3.0?</h1>
+
+          <div class="hero__summary">
+            <p>
+              We dive into the next evolution of the web that claims to put the power
+              of the platforms back into the hands of the people. But is it really
+              fulfilling its promise?
+            </p>
+
+            <a class="button" href="#" aria-label="Read more about The Bright Future of Web 3.0">
+              Read more
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <aside class="new-stories" id="new-stories" aria-labelledby="new-stories-title">
+        <h2 class="new-stories__title" id="new-stories-title">New</h2>
+
+        <article class="new-card" aria-labelledby="new-card-1-title">
+          <h3 class="new-card__title" id="new-card-1-title">
+            <a href="#">Hydrogen VS Electric Cars</a>
+          </h3>
+          <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+        </article>
+
+        <article class="new-card" aria-labelledby="new-card-2-title">
+          <h3 class="new-card__title" id="new-card-2-title">
+            <a href="#">The Downsides of AI Artistry</a>
+          </h3>
+          <p>What are the possible adverse effects of on-demand AI image generation?</p>
+        </article>
+
+        <article class="new-card" aria-labelledby="new-card-3-title">
+          <h3 class="new-card__title" id="new-card-3-title">
+            <a href="#">Is VC Funding Drying Up?</a>
+          </h3>
+          <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+        </article>
+      </aside>
+
+      <section class="popular-stories" id="popular-stories" aria-label="Popular articles">
+        <article class="popular-card" aria-labelledby="popular-card-1-title">
+          <img
+            class="popular-card__image"
+            src="./assets/images/image-retro-pcs.jpg"
+            alt="A retro computer and gaming equipment on a desk."
+            width="200"
+            height="254"
+            loading="lazy"
+          />
+          <div class="popular-card__body">
+            <span class="popular-card__number" aria-hidden="true">01</span>
+            <span class="sr-only">Popular article 1</span>
+            <h2 class="popular-card__title" id="popular-card-1-title">
+              <a href="#">Reviving Retro PCs</a>
+            </h2>
+            <p>What happens when old PCs are given modern upgrades?</p>
+          </div>
+        </article>
+
+        <article class="popular-card" aria-labelledby="popular-card-2-title">
+          <img
+            class="popular-card__image"
+            src="./assets/images/image-top-laptops.jpg"
+            alt="Close-up of a laptop keyboard with red backlit keys."
+            width="200"
+            height="254"
+            loading="lazy"
+          />
+          <div class="popular-card__body">
+            <span class="popular-card__number" aria-hidden="true">02</span>
+            <span class="sr-only">Popular article 2</span>
+            <h2 class="popular-card__title" id="popular-card-2-title">
+              <a href="#">Top 10 Laptops of 2022</a>
+            </h2>
+            <p>Our best picks for various needs and budgets.</p>
+          </div>
+        </article>
+
+        <article class="popular-card" aria-labelledby="popular-card-3-title">
+          <img
+            class="popular-card__image"
+            src="./assets/images/image-gaming-growth.jpg"
+            alt="A hand tossing a white game controller into the air."
+            width="200"
+            height="254"
+            loading="lazy"
+          />
+          <div class="popular-card__body">
+            <span class="popular-card__number" aria-hidden="true">03</span>
+            <span class="sr-only">Popular article 3</span>
+            <h2 class="popular-card__title" id="popular-card-3-title">
+              <a href="#">The Growth of Gaming</a>
+            </h2>
+            <p>How the pandemic has sparked fresh opportunities.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p>
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" rel="noopener">Frontend Mentor</a>.
+        Coded by <a href="https://github.com/meligavincent" rel="noopener">MELIGA Vincent</a>.
+      </p>
+    </footer>
+  </body>
+</html>
